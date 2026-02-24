@@ -1,0 +1,121 @@
+<!doctype html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <title>My Portfolio</title>
+        <link rel="stylesheet" href="style.css" />
+    </head>
+    <body>
+        <!-- NAVBAR -->
+        <nav class="navbar">
+            <div class="nav-logo">YourName</div>
+            <ul class="nav-links" id="nav-links">
+                <li><a href="#Acerca">Acerca</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+            <button class="hamburger" id="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </nav>
+
+        <!-- HERO -->
+        <section class="hero">
+            <h1>Hi, I'm <span class="highlight">Kevin Utz</span></h1>
+            <p>I build things for the web.</p>
+            <a href="#projects" class="btn">See My Work</a>
+        </section>
+
+        <!-- Acerca -->
+        <section class="Acerca" id="Acerca">
+            <h2>Acerca Me</h2>
+            <p>
+                I'm a developer building modern websites. I have experience with
+                WordPress, CSS, and SQL, and I'm growing my skills every day.<br /><br />
+            </p>
+            <div class="skills">
+                <span class="badge">HTML</span>
+                <span class="badge">CSS</span>
+                <span class="badge">SQL</span>
+                <span class="badge">WordPress</span>
+                <span class="badge">JavaScript</span>
+                <span class="badge">Git</span>
+            </div>
+        </section>
+
+        <!-- PROJECTS -->
+        <section class="projects reveal" id="projects">
+            <h2>My Projects</h2>
+            <div class="projects-grid">
+                <div class="project-card">
+                    <div class="project-img"></div>
+                    <div class="project-info">
+                        <h3>Project One</h3>
+                        <p>
+                            A short description of what this project does and
+                            what you learned.
+                        </p>
+                        <a href="#" class="btn-small">View Project</a>
+                    </div>
+                </div>
+
+                <div class="project-card">
+                    <div class="project-img"></div>
+                    <div class="project-info">
+                        <h3>Project Two</h3>
+                        <p>
+                            A short description of what this project does and
+                            what you learned.
+                        </p>
+                        <a href="#" class="btn-small">View Project</a>
+                    </div>
+                </div>
+
+                <div class="project-card">
+                    <div class="project-img"></div>
+                    <div class="project-info">
+                        <h3>Project Three</h3>
+                        <p>
+                            A short description of what this project does and
+                            what you learned.
+                        </p>
+                        <a href="#" class="btn-small">View Project</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- CONTACT -->
+        <section class="contact" id="contact">
+            <h2>Get In Touch</h2>
+            <p>
+                I'm currently open to new opportunities. Feel free to reach out!
+            </p>
+            <form class="contact-form" id="contact-form">
+                <input type="text" id="name" placeholder="Your Name" required />
+                <input
+                    type="email"
+                    id="email"
+                    placeholder="Your Email"
+                    required
+                />
+                <textarea
+                    id="message"
+                    placeholder="Your Message"
+                    rows="5"
+                    required
+                ></textarea>
+                <button type="submit" class="btn">Send Message</button>
+                <p class="form-status" id="form-status"></p>
+            </form>
+        </section>
+
+        <footer>
+            <p>Built with love by <b>Utz Media</b> - 2026</p>
+        </footer>
+        <script src="script.js"></script>
+    </body>
+</html>
